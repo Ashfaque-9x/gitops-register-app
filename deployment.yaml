@@ -11,7 +11,9 @@ spec:
     metadata:
       labels:
         app: register-app
-    spec:
+       spec:
+      imagePullSecrets:
+        - name: regcred
       containers:
         - name: register-app
           image: yogesh7023/register-app-pipeline:latest

@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: register-app
-          image: yogesh7023/register-app-pipeline
+          image: yogesh7023/register-app-pipeline:latest
           resources:
             limits:
               memory: "256Mi"
